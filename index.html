@@ -1,0 +1,14 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; form-action 'none'; base-uri 'none'">
+<title>ميزانية الانتقال | قارن خطتين</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><small>تخطيط المصروفات　 /　 ٠١</small><h1>كم تحتاج للانتقال؟</h1>
+<p>قارن تكاليف مكانين بالعملة نفسها. كل الأرقام في المثال افتراضية، ويمكنك تعديلها.</p></header>
+<main><section class="settings">
+<label>عدد الشهور<input id="months" type="number" min="1" max="120" value="3" required></label>
+<label>وحدة العرض<select id="currency"><option>CAD</option><option>EGP</option><option>SAR</option><option>AED</option><option>USD</option><option>EUR</option></select></label>
+<button id="clear">تصفير المبالغ</button><button id="demo">إرجاع المثال</button><button id="print">طباعة</button></section>
+<output aria-live="polite" id="summary"></output><div id="plans"></div>
+<footer>تغيير العملة يغيّر التسمية فقط. الحساب يشمل تكاليف التأسيس مرة واحدة. تبقى الأرقام على جهازك حتى تحديث الصفحة.</footer></main>
+<script src="budget.js"></script></body></html>
